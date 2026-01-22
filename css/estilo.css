@@ -1,22 +1,17 @@
-/* =======================================================
-   VARIÁVEIS DE CORES (O Segredo do Tema Escuro)
-   ======================================================= */
 :root {
-    /* Cores Padrão (Light Mode) */
-    --cor-primaria: rgba(248, 179, 206, 1);    /* Rosa Principal */
-    --cor-secundaria: rgba(145, 155, 222, 1);  /* Lilás Hover */
-    --bg-body: #ffffff;                        /* Fundo Geral */
-    --bg-secao: rgb(252, 244, 244);            /* Fundo Seções (rosinha claro) */
-    --bg-card: #ffffff;                        /* Fundo dos Cards/Modais */
-    --bg-header: rgba(255, 255, 255, 0.95);    /* Fundo Menu */
-    --texto-titulo: rgba(110, 110, 110, 1);    /* Cinza Escuro */
-    --texto-corpo: rgb(119, 118, 118);         /* Cinza Médio */
+    --cor-primaria: rgba(248, 179, 206, 1);
+    --cor-secundaria: rgba(145, 155, 222, 1);
+    --bg-body: #ffffff;
+    --bg-secao: rgb(252, 244, 244);
+    --bg-card: #ffffff;
+    --bg-header: rgba(255, 255, 255, 0.95);
+    --texto-titulo: rgba(110, 110, 110, 1);
+    --texto-corpo: rgb(119, 118, 118);
     --borda: #f0f0f0;
     --sombra: rgba(0, 0, 0, 0.1);
     --img-bg: rgba(235, 233, 233, 0.5);
 }
 
-/* Cores do Dark Mode */
 body.dark-mode {
     --bg-body: #121212;
     --bg-secao: #1e1e1e;
@@ -29,9 +24,6 @@ body.dark-mode {
     --img-bg: #333;
 }
 
-/* =======================================================
-   RESET E ESTILOS GERAIS
-   ======================================================= */
 * {
     font-family: 'Grandstander', cursive;
     margin: 0;
@@ -50,7 +42,6 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* --- Header --- */
 header {
     display: flex;
     align-items: center;
@@ -81,7 +72,7 @@ header {
 
 .cabecalho a {
     text-decoration: none;
-    color: var(--texto-corpo); /* Usando variável */
+    color: var(--texto-corpo);
     font-size: 18px;
     font-weight: 600;
     transition: all 0.3s ease-in;
@@ -99,14 +90,13 @@ header {
     padding: 8px;
     cursor: pointer;
     transition: all 0.3s ease;
-    user-select: none; /* Impede seleção de texto no ícone */
+    user-select: none;
 }
 
 .cabecalho .material-symbols-outlined:hover {
     background-color: var(--cor-secundaria);
 }
 
-/* --- Seção Início --- */
 .section_inicio {
     padding-top: 120px;
     display: flex;
@@ -191,7 +181,6 @@ header {
     cursor: pointer;
 }
 
-/* --- Sobre Nós --- */
 .sobre-nos-section {
     display: flex;
     align-items: center;
@@ -243,7 +232,6 @@ header {
     text-align: justify;
 }
 
-/* --- Depoimentos --- */
 .terceira_section {
     display: flex;
     align-items: center;
@@ -303,7 +291,6 @@ header {
     text-align: right;
 }
 
-/* --- Doadores --- */
 .section_doadores {
     display: flex;
     background-color: var(--bg-secao);
@@ -366,7 +353,6 @@ header {
     font-size: 15px;
 }
 
-/* --- Contato --- */
 .section_contato {
     display: flex;
     min-height: 800px;
@@ -439,8 +425,8 @@ header {
     padding: 15px;
     border-radius: 10px;
     border: 2px solid var(--cor-primaria);
-    background-color: var(--bg-card); /* Fundo do input */
-    color: var(--texto-corpo); /* Cor do texto digitado */
+    background-color: var(--bg-card);
+    color: var(--texto-corpo);
     outline: none;
 }
 
@@ -461,7 +447,6 @@ header {
     background-color: #eee;
 }
 
-/* --- Footer --- */
 footer {
     background-color: var(--cor-primaria);
     padding: 60px 5% 20px 5%;
@@ -527,33 +512,20 @@ footer {
     color: white;
 }
 
-
-/* =======================================================
-   RESPONSIVIDADE (TABLET: 768px a 1024px)
-   ======================================================= */
 @media (max-width: 1024px) {
-    /* Remover alturas fixas */
     .section_inicio, .sobre-nos-section, .terceira_section, .section_doadores, .section_contato {
         height: auto; min-height: auto; padding-top: 60px; padding-bottom: 60px;
     }
-    
-    /* Fontes menores */
     .section_primeira_parte h1 { font-size: 5rem; }
     .coluna-texto h1, .doadores_container h1, .coluna_texto_contrato h1 { font-size: 45px; }
     .section_segunda_parte img { padding: 20px; }
 }
 
-/* =======================================================
-   RESPONSIVIDADE (MOBILE: Abaixo de 767px)
-   ======================================================= */
 @media (max-width: 767px) {
-    /* Header */
     header { position: relative; flex-direction: column; padding: 15px; height: auto; }
     .logo { width: 130px; margin-bottom: 15px; }
     .cabecalho ul { justify-content: center; gap: 20px; padding: 0; }
     .cabecalho a { font-size: 16px; }
-
-    /* Seção Início */
     .section_inicio { flex-direction: column; text-align: center; padding-top: 30px; gap: 30px; }
     .section_primeira_parte { margin-left: 0; padding: 0 15px; }
     .section_primeira_parte h1 { font-size: 3.5rem; margin-bottom: 10px; }
@@ -561,25 +533,17 @@ footer {
     .botoes_container { justify-content: center; flex-direction: column; width: 100%; }
     .section_primeira_parte button { width: 100%; }
     .section_segunda_parte { margin-right: 0; margin-top: 30px; }
-    
-    /* Sobre Nós */
     .sobre-nos-section { flex-direction: column-reverse; padding: 40px 20px; }
     .coluna-texto h1 { font-size: 32px; text-align: center; }
     .coluna-texto h2 { text-align: center; font-size: 1.2rem; }
     .imagens_container { flex-direction: column; align-items: center; }
     .sobrenos_img { margin: 10px 0 !important; width: 100%; max-width: 250px; }
-    
-    /* Depoimentos */
     .terceira_section { flex-direction: column; padding: 40px 20px; }
     .teste { display: none; }
     .coluna_modal { width: 100%; }
-    
-    /* Doadores */
     .section_doadores { flex-direction: column; padding: 40px 20px; }
     .doadores_container h1 { font-size: 32px; text-align: center; }
     .item_doador { flex-direction: column; text-align: center; align-items: center; }
-    
-    /* Contato */
     .section_contato { flex-direction: column; }
     .coluna_contato { padding: 40px 20px; }
     .coluna_texto_contrato h1 { font-size: 32px; text-align: center; }
@@ -587,8 +551,6 @@ footer {
     .inputs_row { flex-direction: column; gap: 15px; }
     .coluna_formulario_contato button { width: 100%; }
     .mapa_container { width: 100%; height: 300px; }
-    
-    /* Footer */
     .footer-content { flex-direction: column; text-align: center; }
     .social-links { justify-content: center; display: flex; }
 }
